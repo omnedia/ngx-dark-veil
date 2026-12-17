@@ -15,7 +15,7 @@ View all available components at [https://ngxui.com](https://ngxui.com)
 * Adjustable hue shift for color customization.
 * Configurable noise, warp, and scanline intensity.
 * Automatic rendering only when in view (performance-friendly).
-* Standalone Angular component, compatible with Angular 20+.
+* Standalone Angular component, compatible with Angular 22.
 
 ## Installation
 
